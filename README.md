@@ -1,6 +1,8 @@
 # Saltwind Vale
 
 [![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+![rank](https://make.fun/badge/best-open-world-game-20261224-0000/Mahgal/best-open-world-game-20261224-0000/rank.svg)
+![reward](https://make.fun/badge/best-open-world-game-20261224-0000/Mahgal/best-open-world-game-20261224-0000/reward.svg)
 
 An original open-world game in one static folder: cross a whole vale — grassland,
 cracked salt flats, pine forest, a still lake and a snowy ridge — on foot or by
